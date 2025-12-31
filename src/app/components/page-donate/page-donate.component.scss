@@ -1,0 +1,76 @@
+.donate-section {
+  padding: 6rem 1rem;
+  color: var(--steen-main-text);
+
+  .donate-container {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+
+    .donate-title {
+        color: black;
+        font-size: 2.5rem;
+        font-weight: 800;
+        margin-bottom: 1rem;
+    }
+
+    .donate-description {
+      font-size: 1.2rem;
+      line-height: 1.6;
+      color: var(--steen-secondary-text);
+      margin-bottom: 2.5rem;
+    }
+
+    .donation-contact {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: black;
+
+      a {
+        color: var(--steen-primary-accent);
+        text-decoration: none;
+
+        &:hover {
+          text-decoration: underline;
+        }
+      }
+
+      p {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .donate-section {
+    padding: 4rem 1rem;
+  }
+
+  .donate-title {
+    font-size: 2rem;
+  }
+
+  .donate-description {
+    font-size: 1.1rem;
+  }
+
+  .donation-contact {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .donate-section {
+    padding: 3rem 1rem;
+  }
+
+  .donate-title {
+    font-size: 1.8rem;
+  }
+
+  .donate-description, .donation-contact {
+    font-size: 0.95rem;
+  }
+}

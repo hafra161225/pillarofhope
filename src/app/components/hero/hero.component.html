@@ -1,0 +1,23 @@
+<section class="hero-section primary-bg">
+  <div class="swiper hero-swiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide" *ngFor="let slide of slides">
+        <div class="hero-slide" [style.background-image]="'url(' + slide.image + ')'">
+          <div class="hero-overlay"></div>
+          <div class="container hero-content">
+            <div class="hero-text">
+              <h1 class="hero-title">{{ slide.title }}</h1>
+              <h2 class="hero-subtitle">{{ slide.subtitle }}</h2>
+              <p class="hero-description">{{ slide.description }}</p>
+              <a [routerLink]="slide.ctaLink" class="btn-primary hero-cta">{{ slide.ctaText }}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+</section>

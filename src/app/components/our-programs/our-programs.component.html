@@ -1,0 +1,18 @@
+<section class="programs-section primary-bg">
+  <div class="container programs-container">
+    <h2 class="programs-title">Our Programs</h2>
+    <p class="programs-subtitle">
+      We provide a range of services designed to improve the lives of elderly people in our community.
+    </p>
+
+    <div class="program-cards">
+      <div class="program-card" *ngFor="let program of programs">
+        <ion-img [src]="program.image" [alt]="program.title"></ion-img>
+        <div class="program-card-content">
+          <h3>{{ program.title }}</h3>
+          <p>{{ program.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

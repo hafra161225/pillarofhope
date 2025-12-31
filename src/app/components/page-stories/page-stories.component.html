@@ -1,0 +1,19 @@
+<section class="stories-section primary-bg">
+  <div class="container stories-container">
+    <h2 class="stories-title">Heartwarming Stories</h2>
+    <p class="stories-description">
+      Here are some of the inspiring moments from our programs, volunteers, and the elderly people we support. 
+      Each story reflects the impact your support makes in bringing hope and joy.
+    </p>
+
+    <div class="stories-grid">
+      <div class="story-card" *ngFor="let story of stories">
+        <ion-img [src]="story.image" [alt]="story.title"></ion-img>
+        <div class="story-content">
+          <h3>{{ story.title }}</h3>
+          <p>{{ story.description }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
