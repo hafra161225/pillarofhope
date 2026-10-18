@@ -1,7 +1,0 @@
-{
-  "name": "PillarOfHope",
-  "integrations": {
-    "capacitor": {}
-  },
-  "type": "angular-standalone"
-}

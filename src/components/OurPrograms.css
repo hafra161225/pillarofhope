@@ -1,0 +1,134 @@
+.programs-section {
+  padding: 5.5rem 0;
+}
+
+.programs-intro {
+  text-align: center;
+  margin-bottom: 2.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.program-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.program-card {
+  display: block;
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  border: 1px solid rgba(11, 28, 45, 0.05);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.program-card .detail-toggle {
+  display: inline-block;
+}
+
+.program-detail {
+  padding: 5.5rem 0 4.5rem;
+  background: white;
+}
+
+.program-detail-layout {
+  display: flex;
+  align-items: stretch;
+  gap: 3.5rem;
+}
+
+.program-detail-image,
+.program-detail-text {
+  flex: 1 1 420px;
+}
+
+.program-detail-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+@media (min-width: 1025px) {
+  .program-detail-image {
+    position: relative;
+  }
+
+  .program-detail-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    object-position: center 30%;
+  }
+}
+
+.program-detail-text p {
+  font-size: 1.08rem;
+  line-height: 1.75;
+  margin-bottom: 1.1rem;
+  color: var(--steen-secondary-text);
+}
+
+.related-programs {
+  background: var(--page-bg);
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(11, 28, 45, 0.12);
+}
+
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.program-card-content {
+  padding: 1.25rem 1.3rem 1.5rem;
+  text-align: left;
+}
+
+.program-card-content h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+}
+
+.program-card-content p {
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: var(--steen-secondary-text);
+}
+
+@media (max-width: 1024px) {
+  .program-detail-layout {
+    flex-direction: column;
+  }
+
+  .program-detail-image img {
+    max-height: 420px;
+  }
+}
+
+@media (max-width: 768px) {
+  .programs-section {
+    padding: 4rem 0;
+  }
+
+  .program-detail {
+    padding: 4rem 0 3.5rem;
+  }
+}

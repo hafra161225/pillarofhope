@@ -1,0 +1,165 @@
+.about-section {
+  padding: 5.5rem 0;
+  background: white;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.about-text {
+  flex: 1 1 480px;
+}
+
+.about-description {
+  font-size: 1.08rem;
+  line-height: 1.75;
+  margin-bottom: 1.2rem;
+  color: var(--steen-secondary-text);
+}
+
+.about-image {
+  flex: 1 1 380px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 520px;
+  margin-left: auto;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  object-fit: cover;
+  min-height: 320px;
+}
+
+@media (min-width: 1025px) {
+  .about-content {
+    align-items: stretch;
+  }
+
+  .about-section .about-image {
+    position: relative;
+  }
+
+  .about-section .about-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    min-height: 0;
+    margin: 0;
+    object-position: center 28%;
+  }
+}
+
+.about-mission {
+  padding: 0 0 5.5rem;
+  background: white;
+}
+
+.about-mission-content {
+  display: flex;
+  align-items: center;
+  gap: 3.5rem;
+}
+
+.about-mission .about-image img {
+  margin-left: 0;
+  margin-right: auto;
+}
+
+.about-details {
+  padding: 5.5rem 0;
+}
+
+.about-details-block + .about-details-block {
+  margin-top: 4rem;
+}
+
+.about-offices,
+.about-ways {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.about-office,
+.about-way {
+  background: white;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(11, 28, 45, 0.05);
+  padding: 1.5rem 1.4rem;
+}
+
+.about-office {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+}
+
+.about-office svg {
+  flex-shrink: 0;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-top: 0.15rem;
+  color: var(--logo-blue);
+}
+
+.about-office h3,
+.about-way h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+}
+
+.about-office p,
+.about-way p {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--steen-secondary-text);
+}
+
+.about-way {
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about-way:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 40px rgba(11, 28, 45, 0.12);
+}
+
+@media (max-width: 1024px) {
+  .about-content,
+  .about-mission-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .about-image img {
+    margin: 0 auto;
+    min-height: 240px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section,
+  .about-details {
+    padding: 4rem 0;
+  }
+
+  .about-mission {
+    padding-bottom: 4rem;
+  }
+}

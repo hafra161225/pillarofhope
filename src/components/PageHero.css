@@ -1,0 +1,58 @@
+.page-hero-section {
+  position: relative;
+  height: 280px;
+  min-height: 240px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.page-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(11, 28, 45, 0.82) 0%,
+    rgba(11, 28, 45, 0.58) 55%,
+    rgba(197, 23, 88, 0.38) 100%
+  );
+}
+
+.page-hero-section .hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: var(--steen-main-text);
+}
+
+.page-hero-title {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.65rem;
+}
+
+.page-hero-subtitle {
+  font-size: 1.1rem;
+  color: rgba(245, 247, 250, 0.86);
+  max-width: 640px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .page-hero-section {
+    height: 220px;
+    min-height: 200px;
+  }
+
+  .page-hero-title {
+    font-size: 2rem;
+  }
+
+  .page-hero-subtitle {
+    font-size: 1rem;
+  }
+}
