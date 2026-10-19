@@ -44,7 +44,7 @@ export const stories: Story[] = [
     details: [
       'Gifts help pay for daily care, wellness programs, and companionship.',
       'Donations have also been used to improve facilities and keep essential services available.',
-      'To give, reach Piason Rabson using the details on the donate page.',
+      'To give, reach Hannah Bwanali using the details on the donate page.',
     ],
     image: photos.buildingWindows,
     href: '/donate',

@@ -9,11 +9,11 @@ export function PageDonate() {
         <h2 className="section-title">How to Donate</h2>
         <p className="section-lead donate-lead">
           Your gift helps us provide school uniforms and essential school supplies to children whose parents or
-          guardians cannot afford them. Reach Piason Rabson using the details below to make a donation.
+          guardians cannot afford them. Reach Hannah Bwanali using the details below to make a donation.
         </p>
         <div className="info-card">
           <p>
-            <IoPersonOutline /> <span><strong>Founder:</strong> Piason Rabson</span>
+            <IoPersonOutline /> <span><strong>Co-founder:</strong> Hannah Bwanali</span>
           </p>
           <p>
             <IoMailOutline />
@@ -24,7 +24,7 @@ export function PageDonate() {
           <p>
             <IoCallOutline />
             <span>
-              <strong>Phone:</strong> <a href="tel:+27735613256">+27 73 561 3256</a>
+              <strong>Phone:</strong> <a href="tel:+27683467593">+27 68 346 7593</a>
             </span>
           </p>
           <p>

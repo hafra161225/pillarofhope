@@ -52,7 +52,7 @@ INSERT IGNORE INTO stories (slug, title, description, details, image, href, href
   JSON_ARRAY(
     'Gifts help pay for daily care, wellness programs, and companionship.',
     'Donations have also been used to improve facilities and keep essential services available.',
-    'To give, reach Piason Rabson using the details on the donate page.'
+    'To give, reach Hannah Bwanali using the details on the donate page.'
   ),
   '/assets/uploads/106463.jpg',
   '/donate',
